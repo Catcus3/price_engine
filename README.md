@@ -34,13 +34,6 @@ The Price Engine Analysis notebook provides a complete workflow for analyzing lo
 - Evaluates model performance using R² score and visualizes predictions versus actual prices.
 - Provides a reusable function for price prediction given any distance.
 
-**7. Summary and Insights**
-- Outputs key statistics, such as average price per kilometer, strongest feature correlations, and dataset summaries.
-- Presents findings in a clear, business-friendly format for stakeholders.
-
-### Overall Purpose
-The notebook is designed to empower logistics analysts and data scientists to clean, enrich, and model pricing data, enabling data-driven decision-making and more accurate price estimation for transportation services. It demonstrates best practices in data preprocessing, feature engineering, geospatial analysis, and machine learning, all within a reproducible and well-documented workflow.
-
 ### How to Run
 1. Install required Python packages: 
 ```
